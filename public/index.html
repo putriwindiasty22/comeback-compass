@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comeback Compass: return to training with a plan</title>
+<meta name="description" content="Comeback Compass reads your Hevy history and builds a calm, personal plan for returning to training after a break.">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="compass" aria-hidden="true"></span>Comeback Compass</div>
+  <div id="account"></div>
+</header>
+<main>
+  <section class="hero">
+    <p class="eyebrow">For Hevy lifters returning after a break</p>
+    <h1>Life interrupted training.<br>Your comeback has a map.</h1>
+    <p class="lede">Connect Hevy and get a restart plan built from your own history:
+      how long you have been away, what load to start with, and how the first
+      three weeks should ramp. No guilt, no guesswork.</p>
+    <div class="actions">
+      <a class="btn primary" id="connectBtn" href="/auth/login">Connect Hevy</a>
+      <button class="btn" id="sampleBtn" type="button">See a sample comeback</button>
+    </div>
+    <p class="fine" id="oauthNote">Read-only access to workouts, exercise templates,
+      and body measurements. Nothing is posted or changed in your Hevy account.</p>
+  </section>
+  <section id="result" aria-live="polite"></section>
+</main>
+<footer>Built for Hevy Labs. Your data stays between Hevy and this app;
+  sharing is always manual.</footer>
+<script src="/analysis.js"></script>
+<script>
+/* Browser sample uses the same engine via a tiny CommonJS shim. */
+window.module = window.module || {};
+</script>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+{"rewrites":[
+ {"source":"/auth/login","destination":"/api/auth-login"},
+ {"source":"/auth/logout","destination":"/api/auth-logout"},
+ {"source":"/oauth/callback","destination":"/api/oauth-callback"},
+ {"source":"/healthz","destination":"/api/healthz"}]}
